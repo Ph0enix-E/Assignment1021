@@ -9,6 +9,10 @@ public class Main {
         
         System.out.println("Your name is " + name);
         
+        System.out.println("How are you doing today?");
+        String mood = scanner.nextLine();
+        
+        System.out.println("Okay you are " + mood + " today. Have a good rest of your day.");
         scanner.close();
     }
 }
